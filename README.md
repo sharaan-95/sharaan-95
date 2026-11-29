@@ -94,14 +94,7 @@
 
 <img width="80%" src="https://streak-stats.demolab.com?user=sharaan-95&hide_border=true&background=00000000&ring=3B82F6&fire=60A5FA&currStreakLabel=2563EB&sideLabels=3B82F6&currStreakNum=60A5FA&sideNums=2563EB&dates=64748B" alt="GitHub Streak"/>
 
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sharaan-95&bg_color=00000000&color=3B82F6&line=60A5FA&point=2563EB&area=true&hide_border=true" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
+</br>
 
 
 ---
@@ -153,7 +146,7 @@ jobs:
 5. Run the workflow manually once.
 -->
 
----
+
 
 <!-- ==================== CONNECT ==================== -->
 
